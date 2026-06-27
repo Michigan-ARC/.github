@@ -1,12 +1,10 @@
-## Hi there 👋
+# Michigan Advanced Robotics Competition
 
-<!--
+MARC participates in Advanced Robotics Competition (previously DJI RoboMaster), an international robotics competition founded by DJI that combines engineering and live-action gaming. Each year, we design, build, and program robots of different functions that battle in an open arena, completing both combat and technical challenges. This team is perfect for new and experienced members alike who want to learn and use skills in mechanical design, embedded systems, control algorithms, AI, computer vision, project management, budgeting, communication, and teamwork.
 
-**Here are some ideas to get you started:**
+**E:** michigan-arc@umich.edu
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## How we work
+
+- All changes go through pull requests — no direct pushes to `main`
+- Commit messages follow [Conventional Commits](https://www.conventionalcommits.org/) with a scoped ticket number (`feat(001): add turret drive`)
